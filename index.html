@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ticket Booking System</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100">
+    <nav class="bg-blue-600 text-white shadow-lg">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <h1 class="text-2xl font-bold">TicketBook</h1>
+
+            <ul class="flex gap-6">
+                <li><a href="#" class="hover:text-gray-200">Home</a></li>
+                <li><a href="#" class="hover:text-gray-200">Bookings</a></li>
+                <li><a href="#" class="hover:text-gray-200">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+    <section class="bg-blue-600 text-white py-16">
+        <div class="container mx-auto text-center px-6">
+            <h2 class="text-4xl font-bold mb-4">
+                Book Your Journey Easily
+            </h2>
+            <p class="text-lg">
+                Find and reserve tickets in just a few clicks.
+            </p>
+        </div>
+    </section>
+    <section class="container mx-auto px-6 -mt-8">
+        <div class="bg-white rounded-xl shadow-lg p-6">
+
+            <h3 class="text-2xl font-semibold mb-6">
+                Search Tickets
+            </h3>
+
+            <form class="grid md:grid-cols-4 gap-4">
+
+                <div>
+                    <label class="block mb-2 font-medium">From</label>
+                    <input
+                        type="text"
+                        placeholder="Delhi"
+                        class="w-full border rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-blue-500">
+                </div>
+
+                <div>
+                    <label class="block mb-2 font-medium">To</label>
+                    <input
+                        type="text"
+                        placeholder="Mumbai"
+                        class="w-full border rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-blue-500">
+                </div>
+
+                <div>
+                    <label class="block mb-2 font-medium">Travel Date</label>
+                    <input
+                        type="date"
+                        class="w-full border rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-blue-500">
+                </div>
+
+                <div class="flex items-end">
+                    <button
+                        class="w-full bg-blue-600 text-white py-3 rounded-lg hover:bg-blue-700 transition">
+                        Search
+                    </button>
+                </div>
+
+            </form>
+        </div>
+    </section>
+    <section class="container mx-auto px-6 py-12">
+
+        <h3 class="text-3xl font-bold mb-8">
+            Available Tickets
+        </h3>
+
+        <div class="grid md:grid-cols-3 gap-6">
+
+        
+            <div class="bg-white rounded-xl shadow-lg p-6">
+                <h4 class="text-xl font-bold mb-3">
+                    Delhi → Mumbai
+                </h4>
+
+                <p class="text-gray-600 mb-2">
+                    Date: 25 June 2026
+                </p>
+
+                <p class="text-gray-600 mb-4">
+                    Time: 08:00 AM
+                </p>
+
+                <div class="flex justify-between items-center">
+                    <span class="text-2xl font-bold text-green-600">
+                        ₹1200
+                    </span>
+
+                    <button
+                        class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700">
+                        Book Now
+                    </button>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-lg p-6">
+                <h4 class="text-xl font-bold mb-3">
+                    Jaipur → Delhi
+                </h4>
+
+                <p class="text-gray-600 mb-2">
+                    Date: 26 June 2026
+                </p>
+
+                <p class="text-gray-600 mb-4">
+                    Time: 10:30 AM
+                </p>
+
+                <div class="flex justify-between items-center">
+                    <span class="text-2xl font-bold text-green-600">
+                        ₹800
+                    </span>
+
+                    <button
+                        class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700">
+                        Book Now
+                    </button>
+                </div>
+            </div>
+
+        
+            <div class="bg-white rounded-xl shadow-lg p-6">
+                <h4 class="text-xl font-bold mb-3">
+                    Bangalore → Chennai
+                </h4>
+
+                <p class="text-gray-600 mb-2">
+                    Date: 27 June 2026
+                </p>
+
+                <p class="text-gray-600 mb-4">
+                    Time: 07:15 PM
+                </p>
+
+                <div class="flex justify-between items-center">
+                    <span class="text-2xl font-bold text-green-600">
+                        ₹950
+                    </span>
+
+                    <button
+                        class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700">
+                        Book Now
+                    </button>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+    <footer class="bg-gray-900 text-white text-center py-4">
+        <p>© 2026 TicketBook. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
